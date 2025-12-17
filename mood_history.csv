@@ -1,0 +1,40 @@
+timestamp,mood,text,method,confidence
+2025-08-17 08:33:23,happy,"I'm feeling happy today",ML,0.8369648486146423
+2025-12-11 13:31:47,happy,"I'm feeling very good",ML,0.8913078430039165
+2025-12-11 13:32:19,sad,"I'm feeling very sad",ML,0.7801294212293022
+2025-12-11 13:33:14,happy,"I'm feeling joyful
+",ML,0.9356250316472632
+2025-12-12 10:00:39,sad,"i'm feeling sad
+",ML,0.7801294212293022
+2025-12-12 10:02:26,sad,"i'm feeling sad
+",ML,0.7801294212293022
+2025-12-12 19:16:02,angry,"I'm feeling angry",ML,0.913988522064691
+2025-12-12 19:58:36,angry,"I'm feeling stressed",ML,0.6157943691303096
+2025-12-12 19:58:47,scared,"I'm feeling confused",ML,0.8893962821403602
+2025-12-12 19:58:56,scared,"I'm feeling scared",ML,0.905199926413456
+2025-12-12 20:04:03,scared,"I'm feeling frightened",ML,0.9081917083406671
+2025-12-12 20:12:00,happy,"I'm feeling happy",ML,0.8762397394530627
+2025-12-12 20:12:22,happy,"I'm feeling comedy",ML,0.5784547930662061
+2025-12-12 20:12:30,happy,"I'm feeling laughter",ML,0.5634918797416236
+2025-12-12 20:13:03,happy,"I'm feeling calm",ML,0.868422745119828
+2025-12-12 20:13:14,happy,"I'm feeling calm now
+",ML,0.868422745119828
+2025-12-12 20:13:30,happy,"I'm feeling  bored
+",ML,0.39875298443602597
+2025-12-12 20:13:55,sad,"I'm feeling  lonely
+",ML,0.762507870085119
+2025-12-12 21:47:27,angry,"angry",ML,0.972803936774155
+2025-12-12 22:06:30,scared,"i am frightened",ML,0.9681465689531552
+2025-12-12 22:07:45,scared,"i am frightened",ML,0.9681465689531552
+2025-12-12 22:08:00,sad,"i am alone",ML,0.8954878115229351
+2025-12-12 22:10:26,sad,"i am alone",ML,0.8954878115229351
+2025-12-12 22:12:30,angry,"I miss having someone around
+",ML,0.26412415333877093
+2025-12-12 22:18:02,sad,"i am alone",ML,0.8954878115229351
+2025-12-12 22:18:56,sad,"i am alone",ML,0.7560670880976915
+2025-12-12 22:20:23,happy,"i am happy",ML,0.7704692400552386
+2025-12-12 22:20:35,sad,"i am sad",ML,0.7468359869669068
+2025-12-12 22:20:48,angry,"i am contened",ML,0.2155918241108809
+2025-12-12 22:20:59,scared,"i am scared",ML,0.9982653167606164
+2025-12-12 22:21:09,tired,"i am tired",ML,0.948435139421897
+2025-12-12 22:21:20,bored,"i am bored",ML,0.9181361229751162
